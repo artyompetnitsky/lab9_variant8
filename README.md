@@ -13,4 +13,14 @@
 cl /EHsc /std:c++17 task1_at.cpp
 ```
 
+---
+
+## Сборка
+
+```
+cl /EHsc /std:c++17 task1_at.cpp
+```
+
+---
+
 https://github.com/artyompetnitsky/lab9_variant8
